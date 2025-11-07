@@ -7,7 +7,7 @@ version                 - int, the value is always 1
 dataCount               - int, how many {time, heartRate} data we will have later
 
 {                       - heart rate datas, repeat dataCount times
-  time                  - float, timestamp, the mod read it from 'audioTimeSyncController->songTime'
+  time                  - float, timestamp
   heartRate             - int, heart rate data
 }
 
@@ -30,6 +30,10 @@ If you have any idea about the record data, please concat me with issue or disco
 the version number will not bump unless any existing field is changed/removed from the define.
 
 If this number is not 1, you should not read the remains data. Your reader need update.
+
+## `time`
+
+the HeartBeatQuest mod read timestamp from 'audioTimeSyncController->songTime', in seconds.
 
 ## `heartRateDeviceName`
 
