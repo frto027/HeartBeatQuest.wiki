@@ -11,7 +11,7 @@ dataCount               - int, how many {time, heartRate} data we will have late
   heartRate             - int, heart rate data
 }
 
-heartRateDeviceName     - string(4b-length int, follows length-bytes content), a utf-8 format byte array directly from from Java VM
+heartRateDeviceName     - string(4b-length int, follows length-bytes content), a utf-8 format byte array
 
 - The remaining data may not exist in the replay file, check the replay custom data length before read them.
 
@@ -20,30 +20,40 @@ hrAgent                 - string, just like 'user agent' in webbrowser, describe
 - For future compatability, you should assume that there may be more data in the replay file.
 
 ```
-# version number
+
+If you have any idea about the record data, please concat me with issue or discord (@frto027).
+
+# Field Describe
+
+## `version`
 
 the version number will not bump unless any existing field is changed/removed from the define.
 
-# future compat, for data reader
+If this number is not 1, you should not read the remains data. Your reader need update.
 
-More field will be appended to the tail of stucture, if needed. You don't need read all data.
+## `heartRateDeviceName`
 
-# backward compat, for data recorder
-
-Please record data as much as possible if you could provide them.
-
-If you don't want or can't provide one data, leave a default value to tell the data reader.
-
-# heartRateDeviceName
-
-- the Bluetooth device will record this as their own device name.
-- other data sources has no device name is recorded as `<osc>`, `<hyperate>`,`<pulsoid>`
+For the HeartBeatQuest mod:
+- the Bluetooth device will record this as their own device name. 
+- other data sources has no device name is recorded as `<osc>`, `<hyperate>`,`<pulsoid>`,`<lan>`
 - if user disable the device name upload in mod config, the name will be `<hidden>`
 - if the mod can't know the device name, it will be `<unknown>`. This usually doesn't happen.
 
-# hrAgent
+### MOD Behavior: encoding for `heartRateDeviceName`
 
-This string in record file help you identify the mod that record the data.
+The Bluetooth device name that `HeartBeatQuest` recorded is `utf-8` encoded, which directly from `Java VM` in the `HeartBeatQuest` mod. It differs slightly from the standard UTF-8, but is compatible in most cases.
 
-HeartBeatQuest mod did not record `hrAgent` before `v0.3.6`.
+## `hrAgent`
 
+> [!Important]
+> **Always add this when you recording**  
+> If you are developing a mod that reuse the `HeartBeatQuest` custom data ID and the structure for convenience, you MUST add a `hrAgent` to tell the reader that you are not the early version of `HeartBeatQuest` mod. This value also tells the reader how to fix the data if your recorder has any bug or unique behavior, so please avoid using fake hrAgent.
+
+
+This string in record file help you identify the mod name and version that record the data.
+
+### Mod Behavior: early version of `HeartBeatQuest`
+
+You can assume that heart data without this field comes from earlier versions of `HeartBeatQuest`.
+
+`HeartBeatQuest` mod record `hrAgent` in `v0.3.6` or later version.

@@ -1,4 +1,3 @@
-
 ## Game Version Support Matrix
 
 If you have trouble with the latest version, you can download the developer tested mod of your game version, or report it at issue.
@@ -26,3 +25,10 @@ Beatleader record | `0.2.5` or higher version, with beatleader 0.8.63(for game 1
 OSC data source | `0.2.2` or higher version
 Bluetooth inside the game|`0.2.1`
 
+# Mod ID
+
+This mod uses ID `HeartBeatLanReceiver` for historical reason, only for game `1.40.8` or earlier version. 
+
+In the game version later than `1.40.8`, the mod will use id `HeartBeatQuest`.
+
+The data source `LAN`, which mentioned in the old mod ID, is removed in the `v0.3.5`. It is replaced by `OSC` data source.
