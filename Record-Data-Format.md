@@ -34,14 +34,10 @@ If this number is not 1, you should not read the remains data. Your reader need 
 ## `heartRateDeviceName`
 
 For the HeartBeatQuest mod:
-- the Bluetooth device will record this as their own device name. 
+- the Bluetooth device will record this as their own device name. In [Modified UTF-8](https://en.wikipedia.org/wiki/UTF-8#Modified_UTF-8) encoding that directly from `JavaVM`.
 - other data sources has no device name is recorded as `<osc>`, `<hyperate>`,`<pulsoid>`,`<lan>`
 - if user disable the device name upload in mod config, the name will be `<hidden>`
 - if the mod can't know the device name, it will be `<unknown>`. This usually doesn't happen.
-
-### MOD Behavior: encoding for `heartRateDeviceName`
-
-The Bluetooth device name that `HeartBeatQuest` recorded is `utf-8` encoded, which directly from `Java VM` in the `HeartBeatQuest` mod. It differs slightly from the standard UTF-8, but is compatible in most cases.
 
 ## `hrAgent`
 
