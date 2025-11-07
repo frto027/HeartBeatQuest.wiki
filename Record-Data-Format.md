@@ -53,3 +53,7 @@ This string in record file help you identify the mod name and version that recor
 You can assume that heart data without this field comes from earlier versions of `HeartBeatQuest`.
 
 `HeartBeatQuest` mod record `hrAgent` in `v0.3.6` or later version.
+
+# Sample Replay file
+
+- [beatleader 21925389](https://replay.beatleader.com/?scoreId=21925389) Recorded by HeartBeatQuest, without `hrAgent`.
