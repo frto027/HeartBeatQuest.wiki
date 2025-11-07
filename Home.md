@@ -7,4 +7,4 @@ Note that switching data sources requires restarting the game, and the data sour
 This wiki only contains the information that unrelated with the mod version. For other information please refer to `Readme.md`.
 
 - [[Record Data Format]]
-- [[Version-Information]]
+- [[Version Information]]
