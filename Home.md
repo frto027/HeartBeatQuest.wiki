@@ -8,4 +8,3 @@ This wiki only contains the information that unrelated with the mod version. For
 
 - [Record Format](../Record-Data-Format)
 - [Version Info](../Version-Information)
-More information TODO.
