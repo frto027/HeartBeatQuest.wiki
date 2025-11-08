@@ -33,7 +33,7 @@ If this number is not 1, you should not read the remains data. Your reader need 
 
 ## `time`
 
-The HeartBeatQuest mod reads the timestamp from 'audioTimeSyncController->songTime', in seconds.
+The HeartBeatQuest mod reads the timestamp from `audioTimeSyncController->songTime`, in seconds.
 
 ## `heartRateDeviceName`
 
@@ -49,7 +49,7 @@ In most cases, no special handling is required. The Bluetooth device name is rec
 
 ### Mod Behavior: HeartBeatQuest v0.3.6 or later
 
-The string is encoded to standard UTF-8 format. Becareful because you need handle embbed '\0' byte if needed, or large unicode values. 
+The string is encoded to standard UTF-8 format. Be careful because you need handle embbed '\0' byte if needed, or large unicode values.
 
 ## `hrAgent`
 
