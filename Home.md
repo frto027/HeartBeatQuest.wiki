@@ -1,6 +1,6 @@
 Welcome to the HeartBeatQuest wiki!
 
-This wiki only contains the information that unrelated with the mod version. For other information please refer to `Readme.md`.
+This wiki only contains information that is unrelated to the mod version. For other information, please refer to `Readme.md`.
 
-- [[Record Data Format]]
+- [[Replay Record Data Format]]
 - [[Version Information]]
