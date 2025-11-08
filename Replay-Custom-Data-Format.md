@@ -77,5 +77,5 @@ The value looks like `HeartBeatQuest/0.3.6 (bs_1_40_8)`, where `0.3.6` is the mo
 
 # Sample Replay file
 
-- [beatleader 21925389](https://replay.beatleader.com/?scoreId=21925389) Recorded by a HeartBeatQuest, earlier than v0.3.5, without `hrAgent`.
-- [beatleader 27677169](https://replay.beatleader.com/?scoreId=27677169) Recorded By HeartBeatQuest v0.3.6, with `hrAgent`. There is a game pause in this replay.
+- [beatleader 21925389](https://replay.beatleader.com/?scoreId=21925389) Recorded by HeartBeatQuest, earlier than v0.3.5, without `hrAgent`.
+- [beatleader 27677169](https://replay.beatleader.com/?scoreId=27677169) Recorded by HeartBeatQuest v0.3.6, with `hrAgent`. There is a game pause in this replay.
