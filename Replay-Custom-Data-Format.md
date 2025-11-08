@@ -62,7 +62,7 @@ This string in the record file helps you identify the mod name and version that 
 
 ### Mod Behaviour: HeartBeatQuest v0.3.5 or earlier
 
-This field is missing.
+This field does not exist.
 
 You can assume that heart data without this field comes from earlier versions of `HeartBeatQuest`.
 
