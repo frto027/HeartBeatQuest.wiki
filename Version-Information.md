@@ -6,7 +6,7 @@ The latest not tested version can be found at the [github action](https://github
 
  Mod Version |Compat Game Version | Developer Tested Game Version | Comment
 ---|---|---|---
-`0.3.4` `0.3.5`|`1.35.0` - `1.40.8` | `1.40.8`
+`0.3.4` - `0.3.6`|`1.35.0` - `1.40.8` | `1.40.8`
 `0.3.3`| `1.35.0` -  `1.40.8` |  `1.35.0` `1.37.0` `1.40.6` `1.40.7` `1.40.8`
 `0.3.2`| `1.40.6` | `1.40.6`
 `0.3.0`| `1.40.4`|`1.40.4`
