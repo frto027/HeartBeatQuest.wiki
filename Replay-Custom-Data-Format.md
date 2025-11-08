@@ -47,6 +47,10 @@ For the HeartBeatQuest mod:
 
 In most cases, no special handling is required. The Bluetooth device name is recorded using [Modified UTF-8](https://en.wikipedia.org/wiki/UTF-8#Modified_UTF-8) encoding comes directly from `JavaVM`.
 
+### Mod Behavior: HeartBeatQuest v0.3.6 or later
+
+The string is encoded to standard UTF-8 format. Becareful because you need handle embbed '\0' byte if needed, or large unicode values. 
+
 ## `hrAgent`
 
 > [!Important]
@@ -68,4 +72,5 @@ The value looks like `HeartBeatQuest/0.3.6 (bs_1_40_8)`, where `0.3.6` is the mo
 
 # Sample Replay file
 
-- [beatleader 21925389](https://replay.beatleader.com/?scoreId=21925389) Recorded by HeartBeatQuest, without `hrAgent`.
+- [beatleader 21925389](https://replay.beatleader.com/?scoreId=21925389) Recorded by a HeartBeatQuest, earlier than v0.3.5, without `hrAgent`.
+- [beatleader 27677169](https://replay.beatleader.com/?scoreId=27677169) Recorded By HeartBeatQuest v0.3.6, with `hrAgent`.
