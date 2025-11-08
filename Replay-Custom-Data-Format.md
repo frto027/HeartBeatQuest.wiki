@@ -38,10 +38,14 @@ The HeartBeatQuest mod reads the timestamp from 'audioTimeSyncController->songTi
 ## `heartRateDeviceName`
 
 For the HeartBeatQuest mod:
-- The Bluetooth device will record this as their own device name. In [Modified UTF-8](https://en.wikipedia.org/wiki/UTF-8#Modified_UTF-8) encoding comes directly from `JavaVM`.
+- The Bluetooth device will record this as their own device name.
 - Other data sources have no device name and are recorded as `<osc>`, `<hyperate>`,`<pulsoid>`,`<lan>`
 - If the user disables the device name upload in mod config, the name will be `<hidden>`
 - If the mod can't know the device name, it will be `<unknown>`. This usually doesn't happen.
+
+### Mod Behavior: HeartBeatQuest v0.3.5 or earlier
+
+In most cases, no special handling is required. The Bluetooth device name is recorded using [Modified UTF-8](https://en.wikipedia.org/wiki/UTF-8#Modified_UTF-8) encoding comes directly from `JavaVM`.
 
 ## `hrAgent`
 
@@ -52,11 +56,15 @@ For the HeartBeatQuest mod:
 
 This string in the record file helps you identify the mod name and version that records the data.
 
-### Mod Behaviour: early version of `HeartBeatQuest`
+### Mod Behaviour: HeartBeatQuest v0.3.5 or earlier
 
 You can assume that heart data without this field comes from earlier versions of `HeartBeatQuest`.
 
 `HeartBeatQuest` mod record `hrAgent` in `v0.3.6` or later version.
+
+### Mod Behavior: HeartBeatQuest v0.3.6 or later
+
+The value looks like `HeartBeatQuest/0.3.6 (bs_1_40_8)` where `0.3.6` is the mod version and `bs_1_40_8` is the build target game version.
 
 # Sample Replay file
 
