@@ -64,7 +64,7 @@ You can assume that heart data without this field comes from earlier versions of
 
 ### Mod Behavior: HeartBeatQuest v0.3.6 or later
 
-The value looks like `HeartBeatQuest/0.3.6 (bs_1_40_8)` where `0.3.6` is the mod version and `bs_1_40_8` is the build target game version.
+The value looks like `HeartBeatQuest/0.3.6 (bs_1_40_8)`, where `0.3.6` is the mod version and `bs_1_40_8` is the build target game version.
 
 # Sample Replay file
 
