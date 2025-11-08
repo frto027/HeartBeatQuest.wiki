@@ -1,4 +1,4 @@
-The mod records hearts data to the replay file with mod ID `HeartBeatQuest`. For compatibility reasons, [`HRCounter`](https://github.com/qe201020335/HRCounter) also uses this mod ID.
+The mod records hearts data to the BeatLeader replay file with mod ID `HeartBeatQuest`. For compatibility reasons, [`HRCounter`](https://github.com/qe201020335/HRCounter) also uses this mod ID.
 
 Little endian, 4-byte int, 4-byte float, string(length+bytes), which follows the [BSOR](https://github.com/BeatLeader/BS-Open-Replay) format
 
