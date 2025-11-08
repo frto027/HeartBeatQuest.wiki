@@ -62,9 +62,9 @@ This string in the record file helps you identify the mod name and version that 
 
 ### Mod Behaviour: HeartBeatQuest v0.3.5 or earlier
 
-You can assume that heart data without this field comes from earlier versions of `HeartBeatQuest`.
+This field is missing.
 
-`HeartBeatQuest` mod record `hrAgent` in `v0.3.6` or later version.
+You can assume that heart data without this field comes from earlier versions of `HeartBeatQuest`.
 
 ### Mod Behavior: HeartBeatQuest v0.3.6 or later
 
