@@ -65,7 +65,7 @@ The string is encoded to standard UTF-8 format. Be careful because you need hand
 
 This string in the record file helps you identify the mod name and version that records the data.
 
-### Mod Behaviour: HeartBeatQuest v0.3.5 or earlier
+### Mod Behavior: HeartBeatQuest v0.3.5 or earlier
 
 This field does not exist.
 
