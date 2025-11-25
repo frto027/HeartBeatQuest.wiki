@@ -9,4 +9,4 @@ I consider the server an enhancement, not a strict requirement. If the service b
 
 # Source Code
 
-The server is close source because I want minimize the attack surface. It's a cloudflare wroker. If someone want access it, please [[concat me]].
+The server is close source because I want minimize the attack surface. It's a cloudflare wroker. If someone want access it, please [[contact me]].
