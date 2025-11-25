@@ -4,3 +4,5 @@ This wiki only contains information that is unrelated to the mod version. For ot
 
 - [[Replay Custom Data Format]]
 - [[Version Information]]
+- [[Heart Server Information]]
+- [[Concat Me]]
