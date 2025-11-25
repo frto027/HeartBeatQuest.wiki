@@ -23,7 +23,7 @@ hrAgent                 - string, just like 'user agent' for a browser, describe
 
 ```
 
-If you have any ideas about the record data, please contact me via [issue](https://github.com/frto027/HeartBeatQuest/issues) or on Discord (@frto027).
+If you have any ideas about the record data, please [[contact me]].
 
 # Field Describe
 
