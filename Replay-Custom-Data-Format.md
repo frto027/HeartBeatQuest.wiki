@@ -38,7 +38,7 @@ If this number is not 1, you should not read the remains data. Your reader need 
 The HeartBeatQuest mod reads the timestamp from `audioTimeSyncController->songTime`, in seconds.
 
 For the HeartBeatQuest mod:
-- HeartBeatQuest does not post-process the data. The data is recorded regardless of whether it has changed. The "time" refers to the song time when the mod received the data.
+- HeartBeatQuest does not post-process the heart data. The heart data is recorded even if it is not changed since last device report. The "time" refers to the song time when the mod received the data.
 
 ## `heartRateDeviceName`
 
