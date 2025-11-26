@@ -1,6 +1,6 @@
 # Avaliability
 
-The following functions require Internet connection with the server:
+The following functions require Internet connection with the HeartBeatQuest private server:
 
 - HypeRate. All function required.
 - Pulsoid. Only pair/login is required. You can edit your mod config file manually to provide a token without any connection with the server.
