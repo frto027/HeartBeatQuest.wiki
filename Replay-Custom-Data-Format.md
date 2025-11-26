@@ -23,7 +23,7 @@ hrAgent                 - string, just like 'user agent' for a browser, describe
 
 ```
 
-If you have any ideas about the record data, please [[contact me]].
+If you have any ideas/questions about the record data, please [[contact me]].
 
 # Field Describe
 
