@@ -1,6 +1,6 @@
 ## Game Version Support Matrix
 
-If you have trouble with the latest mod version with an old game version, the best solution is upgrade your game version! Please open [issue](https://github.com/frto027/HeartBeatQuest/issues) if you find any problem about the mod bug.  
+If you have trouble with the latest mod version with an old game version, the best solution is upgrade your game version! Please open [issue](https://github.com/frto027/HeartBeatQuest/issues) if you find any bug about the mod.  
 You can also download the developer tested mod of your game version.
 
 > Again, please please please upgrade your game version if possible. Old games are often abandoned by mod developers.
