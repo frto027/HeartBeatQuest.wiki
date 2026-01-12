@@ -1,6 +1,9 @@
 ## Game Version Support Matrix
 
-If you have trouble with the latest version, you can download the developer tested mod of your game version, or report it at issue.
+If you have trouble with the latest mod version with an old game version, the best solution is upgrade your game version! Please open [issue](https://github.com/frto027/HeartBeatQuest/issues) if you find any problem.  
+You can also download the developer tested mod of your game version.
+
+> Again, please please please upgrade your game version if possible. Old games are often abandoned by mod developers.
 
 The latest not tested version can be found at the [github action](https://github.com/frto027/HeartBeatLanClientBSQuest/actions/workflows/qmod_build.yml) page, or [pull request](https://github.com/frto027/HeartBeatLanClientBSQuest/pulls) page for the latest game version by an auto bump robot if avaliable.
 
