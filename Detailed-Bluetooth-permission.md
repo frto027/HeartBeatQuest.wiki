@@ -1,4 +1,4 @@
-For mod version `>0.3.7`, the BLE connection has been changed. There are multiple setups for you depends on your game's apk version.
+For mod version `>0.3.7`, the BLE connection progress has been changed. There are multiple setups for you depends on your game's apk version.
 
 ### All in one setup
 
