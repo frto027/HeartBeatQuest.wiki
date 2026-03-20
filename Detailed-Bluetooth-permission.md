@@ -2,7 +2,7 @@ For mod version `>0.3.7`, the BLE connection has been changed. There are multipl
 
 ### All in one setup
 
-This should works for all game versions.
+This should works for all game versions and all mod version(including mod version `<=0.3.7`).
 ```
 android.permission.BLUETOOTH
 android.permission.BLUETOOTH_ADMIN
