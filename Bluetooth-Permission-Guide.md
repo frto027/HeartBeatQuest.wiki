@@ -16,11 +16,9 @@ android.permission.BLUETOOTH_SCAN
 android.permission.BLUETOOTH_CONNECT
 android.permission.ACCESS_FINE_LOCATION
 ```
-And you MUST enable ACCURACY LOCATION for your Quest's system, follow [the meta's guide](https://www.meta.com/help/quest/1202271140482151).
+And you MUST enable **accuracy** location for your Quest's system, follow [the meta's guide](https://www.meta.com/help/quest/1202271140482151).
 
-However, you don't need FINE LOCATION permission if:
-- You are playing a newer game version like `1.40.8` that target sdk `>30`.
-- Patch the game's manifest properly
+However, you don't need location permission if you patch the game's manifest in a more complex way.
 
 See the following section for minimum permission setup.
 
