@@ -48,7 +48,7 @@ The manifest patch should looks like this:
 <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
 ```
 
-If you are using mbf, you need add this to your manifest's xml manually. Do **NOT** use the previous one and your game will be uninstalled.
+If you are using mbf, you need add this to your manifest's xml manually. Do **NOT** use the previous one and your game will be uninstalled. Use this instead:
 
 ```xml
 <uses-permission android:name="android.permission.BLUETOOTH_SCAN"
