@@ -1,6 +1,9 @@
-For mod version `>0.3.7`, the BLE connection progress has been changed. There are multiple setups for you depends on your game's apk version.
+> [!TIP]
+> You don't need follow this guide if you are in the normal release. Just turn on Bluetooth permission toggle in your mbf's settings and repatch your game.
 
-You don't need follow this guide if you are in the normal release. Please turn on Bluetooth permission toggle in your mbf's settings and repatch your game.
+# Bluetooth Permission Guide
+
+For mod version `>0.3.7`, the BLE connection progress has been changed. There are multiple setups for you depends on your game's apk version.
 
 For mod version `<= 0.3.7`, You can just refert to [this guide](https://github.com/frto027/HeartBeatQuest/wiki/Bluetooth-permission-earlier-than-0.3.7).
 
