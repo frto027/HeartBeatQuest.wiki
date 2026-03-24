@@ -5,7 +5,7 @@
 
 For mod version `>=0.4.0`, the BLE connection progress has been changed. There are multiple setup options for you.
 
-For mod version `<0.4.0`, You can just refert to [this guide](https://github.com/frto027/HeartBeatQuest/wiki/Bluetooth-permission-earlier-than-0.3.7).
+For mod version `<0.4.0`, You can just refert to [this section](#bluetooth-permission-for-mod-version-040).
 
 ## All in one setup
 
