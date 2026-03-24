@@ -28,9 +28,7 @@ See the following section for minimum permission setup.
 
 The following guide is only for mod version `>=0.4.0`.
 
-The mod automatically detect your game's permission list, and change the running mode.
-
-For BeatSaber, you have two options to setup your manifest.
+For BeatSaber, you have two options to setup your manifest. The mod will automatically detect which setup you've done with the game's permission list.
 
 ### Setup1: Enable Bluetooth without LOCATION permission
 
