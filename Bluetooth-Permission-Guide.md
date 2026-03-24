@@ -3,13 +3,13 @@
 
 # Bluetooth Permission Guide
 
-For mod version `>0.3.7`, the BLE connection progress has been changed. There are multiple setup options for you.
+For mod version `>=0.4.0`, the BLE connection progress has been changed. There are multiple setup options for you.
 
-For mod version `<= 0.3.7`, You can just refert to [this guide](https://github.com/frto027/HeartBeatQuest/wiki/Bluetooth-permission-earlier-than-0.3.7).
+For mod version `<0.4.0`, You can just refert to [this guide](https://github.com/frto027/HeartBeatQuest/wiki/Bluetooth-permission-earlier-than-0.3.7).
 
 ## All in one setup
 
-This should works for all game versions and all mod version (including mod version `<=0.3.7` or `>0.3.7`).
+This should works for all game versions and all mod version (including mod version `<0.4.0` or `>=0.4.0`).
 ```
 android.permission.BLUETOOTH
 android.permission.BLUETOOTH_SCAN
@@ -26,7 +26,7 @@ See the following section for minimum permission setup.
 
 ## Detail setup
 
-The following guide is only for mod version `>0.4.0`.
+The following guide is only for mod version `>=0.4.0`.
 
 The mod automatically detect your game's permission list, and change the running mode.
 
@@ -77,3 +77,10 @@ You need:
 And you MUST enable **accuracy location** for your Quest's system, follow [the meta's guide](https://www.meta.com/help/quest/1202271140482151). Read more about the mod's behavior [here](https://github.com/frto027/HeartBeatQuest/wiki/Enable-Location-Permission-for-your-Quest's-system).
 
 -->
+
+## Bluetooth permission for mod version `<0.4.0`
+
+You need patch the game with the following permission if you are using the mod with version `<0.4.0`:
+
+>        android.permission.BLUETOOTH
+>        android.permission.BLUETOOTH_CONNECT
