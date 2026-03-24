@@ -1,8 +1,12 @@
 For mod version `>0.3.7`, the BLE connection progress has been changed. There are multiple setups for you depends on your game's apk version.
 
-### All in one setup
+You don't need follow this guide if you are in the normal release. Please turn on Bluetooth permission toggle in your mbf's settings and repatch your game.
 
-This should works for all game versions and all mod version(including mod version `<=0.3.7`).
+For mod version `<= 0.3.7`, You can just refert to [this guide](https://github.com/frto027/HeartBeatQuest/wiki/Bluetooth-permission-earlier-than-0.3.7).
+
+## All in one setup
+
+This should works for all game versions and all mod version (including mod version `<=0.3.7` or `>0.3.7`).
 ```
 android.permission.BLUETOOTH
 android.permission.BLUETOOTH_SCAN
@@ -17,7 +21,18 @@ However, you don't need FINE LOCATION permission if:
 
 See the following section for minimum permission setup.
 
-### For game sdk version `> 30` without FINE_LOCATION permission setup
+## Detail setup
+
+The following guide is only for mod version `>0.4.0`.
+
+The mod automatically detect your game's permission list, and change the running mode.
+
+For BeatSaber, you have two options to setup your manifest.
+
+### Setup1: Enable Bluetooth without FINE_LOCATION permission
+
+> [!TIP]
+> Use Setup2, then you don't need edit your manifest manually.
 
 You need:
 >        android.permission.BLUETOOTH_SCAN , and with flag neverForLocation 
@@ -29,7 +44,16 @@ The manifest patch should looks like this:
     android:usesPermissionFlags="neverForLocation" />
 <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
 ```
-### For game sdk verison `> 30` with FINE_LOCATION permission setup
+
+If you are using mbf, you need add this to your manifest's xml manually. Do **NOT** use the previous one and your game will be uninstalled.
+
+```xml
+<uses-permission android:name="android.permission.BLUETOOTH_SCAN"
+    android:usesPermissionFlags="65536" />
+<uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+```
+
+### Setup2: Bluetooth with FINE_LOCATION permission
 
 You need:
 >        android.permission.BLUETOOTH_SCAN 
@@ -37,7 +61,7 @@ You need:
 >        android.permission.ACCESS_FINE_LOCATION
 
 And you MUST enable ACCURACY LOCATION for your Quest's system, follow [the meta's guide](https://www.meta.com/help/quest/1202271140482151). Read more about the mod's behavior [here](https://github.com/frto027/HeartBeatQuest/wiki/Enable-Location-Permission-for-your-Quest's-system).
-
+<!--
 ### For game sdk version `<= 30`
 
 You don't need this setup. Because Beatsaber 1.37.0 already have sdk version 32.
@@ -47,5 +71,6 @@ You need:
 >        android.permission.BLUETOOTH_ADMIN
 >        android.permission.ACCESS_FINE_LOCATION
 
-And you MUST enable ACCURACY LOCATION for your Quest's system, follow [the meta's guide](https://www.meta.com/help/quest/1202271140482151). Read more about the mod's behavior [here](https://github.com/frto027/HeartBeatQuest/wiki/Enable-Location-Permission-for-your-Quest's-system).
+And you MUST enable **accuracy location** for your Quest's system, follow [the meta's guide](https://www.meta.com/help/quest/1202271140482151). Read more about the mod's behavior [here](https://github.com/frto027/HeartBeatQuest/wiki/Enable-Location-Permission-for-your-Quest's-system).
 
+-->
