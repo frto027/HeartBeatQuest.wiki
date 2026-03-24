@@ -9,7 +9,7 @@ For mod version `<0.4.0`, You can just refert to [this section](#bluetooth-permi
 
 ## All in one setup
 
-This should works for all game versions and all mod version (including mod version `<0.4.0` or `>=0.4.0`).
+This should works for all game versions and all mod version (including both of mod version `<0.4.0` and `>=0.4.0`).
 ```
 android.permission.BLUETOOTH
 android.permission.BLUETOOTH_SCAN
