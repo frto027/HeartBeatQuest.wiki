@@ -35,20 +35,20 @@ For BeatSaber, you have two options to setup your manifest.
 ### Setup1: Enable Bluetooth without LOCATION permission
 
 > [!TIP]
-> Use Setup2, then you don't need edit your manifest manually.
+> This setup need you add a flag to permission. If you can't do it, please use the setup2.
 
 You need:
 >        android.permission.BLUETOOTH_SCAN , and with flag neverForLocation 
 >        android.permission.BLUETOOTH_CONNECT
 
-The manifest patch should looks like this:
+The manifest patch should looks like this (if your patch tools are generate manifest binary with tools like [aapt2](https://developer.android.com/tools/aapt2)):
 ```xml
 <uses-permission android:name="android.permission.BLUETOOTH_SCAN"
     android:usesPermissionFlags="neverForLocation" />
 <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
 ```
 
-If you are using mbf, you need add this to your manifest's xml manually. Do **NOT** use the previous one and your game will be uninstalled. Use this instead:
+If you're using mbf, you need add this to your manifest's xml manually. Do **NOT** use the previous one and your game will be uninstalled. Use this instead:
 
 ```xml
 <uses-permission android:name="android.permission.BLUETOOTH_SCAN"
