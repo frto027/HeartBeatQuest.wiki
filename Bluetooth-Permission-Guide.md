@@ -63,17 +63,21 @@ You need:
 
 And you MUST enable **accuracy** location for your Quest's system, follow [the meta's guide](https://www.meta.com/help/quest/1202271140482151).
 
+<!--
+
 ### Setup3: For game sdk version `<= 30`
 
-You don't need this setup. Because Beatsaber 1.35.0 already has sdk version 32.
+You don't need this setup since BeatSaber 1.35.0 already has sdk version 32.  
 
-You need:
+While the mod support this setup, it doesn't work with beatsaber. 
+
+If the game sdk version is lower than 31, you need:
 >        android.permission.BLUETOOTH
 >        android.permission.BLUETOOTH_ADMIN
 >        android.permission.ACCESS_FINE_LOCATION
 
 And you MUST enable **accuracy** location for your Quest's system, follow [the meta's guide](https://www.meta.com/help/quest/1202271140482151).
-
+-->
 ## Bluetooth permission for mod version `<0.4.0`
 
 You need patch the game with the following permission if you are using the mod with version `<0.4.0`:
