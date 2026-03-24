@@ -16,7 +16,7 @@ android.permission.BLUETOOTH_SCAN
 android.permission.BLUETOOTH_CONNECT
 android.permission.ACCESS_FINE_LOCATION
 ```
-And you MUST enable ACCURACY LOCATION for your Quest's system, follow [the meta's guide](https://www.meta.com/help/quest/1202271140482151). Read more about the mod's behavior [here](https://github.com/frto027/HeartBeatQuest/wiki/Enable-Location-Permission-for-your-Quest's-system).
+And you MUST enable ACCURACY LOCATION for your Quest's system, follow [the meta's guide](https://www.meta.com/help/quest/1202271140482151).
 
 However, you don't need FINE LOCATION permission if:
 - You are playing a newer game version like `1.40.8` that target sdk `>30`.
@@ -61,20 +61,18 @@ You need:
 >        android.permission.BLUETOOTH_CONNECT
 >        android.permission.ACCESS_FINE_LOCATION
 
-And you MUST enable **accuracy** location for your Quest's system, follow [the meta's guide](https://www.meta.com/help/quest/1202271140482151). Read more about the mod's behavior [here](https://github.com/frto027/HeartBeatQuest/wiki/Enable-Location-Permission-for-your-Quest's-system).
-<!--
-### For game sdk version `<= 30`
+And you MUST enable **accuracy** location for your Quest's system, follow [the meta's guide](https://www.meta.com/help/quest/1202271140482151).
 
-You don't need this setup. Because Beatsaber 1.37.0 already have sdk version 32.
+### Setup3: For game sdk version `<= 30`
+
+You don't need this setup. Because Beatsaber 1.35.0 already has sdk version 32.
 
 You need:
 >        android.permission.BLUETOOTH
 >        android.permission.BLUETOOTH_ADMIN
 >        android.permission.ACCESS_FINE_LOCATION
 
-And you MUST enable **accuracy location** for your Quest's system, follow [the meta's guide](https://www.meta.com/help/quest/1202271140482151). Read more about the mod's behavior [here](https://github.com/frto027/HeartBeatQuest/wiki/Enable-Location-Permission-for-your-Quest's-system).
-
--->
+And you MUST enable **accuracy** location for your Quest's system, follow [the meta's guide](https://www.meta.com/help/quest/1202271140482151).
 
 ## Bluetooth permission for mod version `<0.4.0`
 
