@@ -3,7 +3,7 @@
 
 # Bluetooth Permission Guide
 
-For mod version `>0.3.7`, the BLE connection progress has been changed. There are multiple setups for you depends on your game's apk version.
+For mod version `>0.3.7`, the BLE connection progress has been changed. There are multiple setup options for you.
 
 For mod version `<= 0.3.7`, You can just refert to [this guide](https://github.com/frto027/HeartBeatQuest/wiki/Bluetooth-permission-earlier-than-0.3.7).
 
@@ -32,7 +32,7 @@ The mod automatically detect your game's permission list, and change the running
 
 For BeatSaber, you have two options to setup your manifest.
 
-### Setup1: Enable Bluetooth without FINE_LOCATION permission
+### Setup1: Enable Bluetooth without LOCATION permission
 
 > [!TIP]
 > Use Setup2, then you don't need edit your manifest manually.
@@ -56,7 +56,7 @@ If you are using mbf, you need add this to your manifest's xml manually. Do **NO
 <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
 ```
 
-### Setup2: Bluetooth with FINE_LOCATION permission
+### Setup2: Bluetooth with LOCATION permission
 
 You need:
 >        android.permission.BLUETOOTH_SCAN 
