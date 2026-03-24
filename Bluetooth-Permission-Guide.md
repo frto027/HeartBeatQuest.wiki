@@ -35,7 +35,7 @@ For BeatSaber, you have two options to setup your manifest.
 ### Setup1: Enable Bluetooth without LOCATION permission
 
 > [!TIP]
-> This setup need you add a flag to permission. If you can't do it, please use the setup2.
+> This setup need you add a flag to permission. If you have trouble, please use the setup2.
 
 You need:
 >        android.permission.BLUETOOTH_SCAN , and with flag neverForLocation 
