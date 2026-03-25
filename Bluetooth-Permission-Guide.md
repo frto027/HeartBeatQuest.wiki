@@ -72,7 +72,7 @@ If you're using mbf, you need add this to your manifest's xml manually. Do **NOT
 > [!CAUTION]
 > Setup3 doesn't work for any game. This is only for document. Do NOT do this.
 
-You don't need this setup, since BeatSaber 1.35.0 already has sdk version 32. Currently, the oldest released game version of this mod is 1.35.0.
+You don't need this setup, since BeatSaber 1.35.0 already has sdk version 32. Currently, the oldest released game version supported by this mod is 1.35.0.
 
 If the game sdk version is lower than 31, you need:
 ```
