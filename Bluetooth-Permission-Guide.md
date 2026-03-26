@@ -1,64 +1,77 @@
 > [!TIP]
-> You don't need follow this guide if you are in the normal release. Just turn on Bluetooth permission toggle in your mbf's settings and repatch your game.
+> **Using the normal release?** You don't need this guide. Enable the Bluetooth permission toggle in your mbf settings and repatch your game.
 
 # Bluetooth Permission Guide
 
-For mod version `>=0.4.0`, the BLE connection progress has been changed. There are multiple setup options for you.
+**Jump to your situation:**
+- [All-in-one setup](#all-in-one-setup) — works for every version, simplest option
+- [Minimum permission setup](#minimum-permission-setup) — Minimum setup for mod `>=0.4.0`. pick one of Setup 1 or Setup 2
+- [Mod version `<0.4.0` (legacy)](#mod-version-040-legacy) — Using mod `<0.4.0`? jump straight here
 
-For mod version `<0.4.0`, You can just refert to [this section](#bluetooth-permission-for-mod-version-040).
+---
 
-## All in one setup
+## All-in-one setup
 
-This should works for all game versions and all mod version (including both of mod version `<0.4.0` and `>=0.4.0`).
+The safest choice. Works for **all game versions** and **all mod versions**.
+
 ```
 android.permission.BLUETOOTH
 android.permission.BLUETOOTH_SCAN
 android.permission.BLUETOOTH_CONNECT
 android.permission.ACCESS_FINE_LOCATION
 ```
-And you MUST enable **accuracy** location for your Quest's system, follow [the meta's guide](https://www.meta.com/help/quest/1202271140482151).
 
-However, you don't need location permission if you patch the game's manifest in a more complex way.
+> [!WARNING]
+> You must enable **accuracy location** on your Quest system. Follow [Meta's guide](https://www.meta.com/help/quest/1202271140482151).
 
-See the following section for minimum permission setup.
+If you'd rather avoid the location permission entirely, see [Setup 2](#setup-2--bluetooth-without-location-permission) below.
+
+---
 
 ## Minimum permission setup
 
-The following guide is only for mod version `>=0.4.0`.
+> [!NOTE]
+> This section is for mod version `>=0.4.0` only. The mod auto-detects your setup from the game's permission list.
 
-For BeatSaber, you have two options to setup your manifest. The mod will automatically detect which setup you've done with the game's permission list.
+Choose **one** of the following setups.
 
-### Setup1: Bluetooth with LOCATION permission
+---
 
-You need:
+### Setup 1 — Bluetooth with location permission ✓ Recommended
+
 ```
-android.permission.BLUETOOTH_SCAN 
+android.permission.BLUETOOTH_SCAN
 android.permission.BLUETOOTH_CONNECT
 android.permission.ACCESS_FINE_LOCATION
 ```
 
-And you MUST enable **accuracy** location for your Quest's system, follow [the meta's guide](https://www.meta.com/help/quest/1202271140482151).
+> [!WARNING]
+> You must enable **accuracy location** on your Quest system. Follow [Meta's guide](https://www.meta.com/help/quest/1202271140482151).
 
-### Setup2: Enable Bluetooth without LOCATION permission
+---
+
+### Setup 2 — Bluetooth without location permission
 
 > [!TIP]
-> This setup need you add a flag to permission. If you have trouble, please use the setup1.
-
-You need:
+> This setup requires adding a special flag to one permission. If anything goes wrong, fall back to [Setup 1](#setup-1--bluetooth-with-location-permission--recommended).
 
 ```
-android.permission.BLUETOOTH_SCAN , and with flag neverForLocation 
+android.permission.BLUETOOTH_SCAN   ← requires the neverForLocation flag
 android.permission.BLUETOOTH_CONNECT
 ```
 
-The manifest patch should looks like this (if your patch tools are generate manifest binary with tools like [aapt2](https://developer.android.com/tools/aapt2)):
+**If you're using a standard manifest tool (e.g. [aapt2](https://developer.android.com/tools/aapt2)):**
+
 ```xml
 <uses-permission android:name="android.permission.BLUETOOTH_SCAN"
     android:usesPermissionFlags="neverForLocation" />
 <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
 ```
 
-If you're using mbf, you need add this to your manifest's xml manually. Do **NOT** use the previous one and your game will be uninstalled. Use this instead:
+**If you're using mbf:**
+
+> [!CAUTION]
+> Do **NOT** use `neverForLocation` as a string in mbf — it will cause the game to be uninstalled. Use the numeric equivalent `65536` instead:
 
 ```xml
 <uses-permission android:name="android.permission.BLUETOOTH_SCAN"
@@ -66,26 +79,34 @@ If you're using mbf, you need add this to your manifest's xml manually. Do **NOT
 <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
 ```
 
+> `65536` is the numeric value of `neverForLocation` required by mbf's manifest format.
 
-### Setup3: For game sdk version `<= 30`
+---
+
+### Setup 3 — SDK version `<= 30` (documentation only)
 
 > [!CAUTION]
-> Setup3 doesn't work for any game. This is only for document. Do NOT do this.
+> **Do not follow this setup.** It is included for reference only. BeatSaber 1.35.0 — the oldest version this mod supports — already targets SDK 32, so this path is never needed.
 
-You don't need this setup, since BeatSaber 1.35.0 already has sdk version 32. Currently, the oldest released game version supported by this mod is 1.35.0.
+<details>
+<summary>Show anyway</summary>
 
-If the game sdk version is lower than 31, you need:
+The mod has code that works for games that SDK version `<= 30`.
+
 ```
 android.permission.BLUETOOTH
 android.permission.BLUETOOTH_ADMIN
 android.permission.ACCESS_FINE_LOCATION
 ```
 
-And you MUST enable **accuracy** location for your Quest's system, follow [the meta's guide](https://www.meta.com/help/quest/1202271140482151).
+</details>
 
-## Bluetooth permission for mod version `<0.4.0`
+---
 
-You need patch the game with the following permission if you are using the mod with version `<0.4.0`:
+## Mod version `<0.4.0` (legacy)
+
+Patch the game with only these two permissions:
+
 ```
 android.permission.BLUETOOTH
 android.permission.BLUETOOTH_CONNECT
