@@ -22,7 +22,7 @@ However, you don't need location permission if you patch the game's manifest in 
 
 See the following section for minimum permission setup.
 
-## Detail setup
+## Minimum permission setup
 
 The following guide is only for mod version `>=0.4.0`.
 
