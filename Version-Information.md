@@ -7,16 +7,28 @@ You can also download the developer tested mod of your game version.
 
 The latest not tested version can be found at the [github action](https://github.com/frto027/HeartBeatLanClientBSQuest/actions/workflows/qmod_build.yml) page, or [pull request](https://github.com/frto027/HeartBeatLanClientBSQuest/pulls) page for the latest game version by an auto bump robot if avaliable.
 
- Mod Version |Compat Game Version | Developer Tested Game Version | Comment
----|---|---|---
-`0.3.7`| `1.35.0` - `1.40.8` | `1.37.0` `1.40.8`
-`0.3.4` - `0.3.6`|`1.35.0` - `1.40.8` | `1.40.8`
-`0.3.3`| `1.35.0` -  `1.40.8` |  `1.35.0` `1.37.0` `1.40.6` `1.40.7` `1.40.8`
-`0.3.2`| `1.40.6` | `1.40.6`
-`0.3.0`| `1.40.4`|`1.40.4`
-`0.2.3` - `0.2.6`| `1.37.0` | `1.37.0`
-`0.2.0` - `0.2.2`| `1.35.0`|`1.35.0`
-`0.1.0` - `0.1.1`| `1.28.0`|`1.28.0`| Very early version, hard to use, don't use it
+<table>
+<tr><th>Mod Version</th><th>Compat Game Ver</th><th> Developer Tested Game Ver</th><th> Comment </th></tr>
+<tr>
+  <td><code>0.4.0</code></td>
+  <td rowspan=4> <code>1.35.0</code> <code>1.37.0</code> <code>1.40.6</code> <code>1.40.7</code> <code>1.40.8</code> </td>
+  <td> <code>1.40.8</code></td>
+  <td>This is a pre-release.</td>
+</tr>
+<tr>
+  <td><code>0.3.7</code></td>
+  <!-- td -->
+  <td><code>1.37.0</code><code>1.40.8</code></td>
+  <td></td>
+</tr>
+<tr><td><code>0.3.4</code> - <code>0.3.6</code></td><td><code>1.40.8</code></td><td></td></tr>
+<tr><td><code>0.3.3</code></td><td> <code>1.35.0</code> <code>1.37.0</code> <code>1.40.6</code> <code>1.40.7</code> <code>1.40.8</code></td><td></td></tr>
+<tr><td><code>0.3.2</code></td><td> <code>1.40.6</code> </td><td> <code>1.40.6</code></td><td></td></tr>
+<tr><td><code>0.3.0</code></td><td> <code>1.40.4</code></td><td><code>1.40.4</code></td><td></td></tr>
+<tr><td><code>0.2.3</code> - <code>0.2.6</code></td><td> <code>1.37.0</code> </td><td> <code>1.37.0</code></td><td></td></tr>
+<tr><td><code>0.2.0</code> - <code>0.2.2</code></td><td> <code>1.35.0</code></td><td><code>1.35.0</code></td><td></td></tr>
+<tr><td><code>0.1.0</code> - <code>0.1.1</code></td><td> <code>1.28.0</code></td><td><code>1.28.0</code></td><td> Very early version, hard to use, don't use it</td></tr>
+</table>
 
 ## Key Features
 
