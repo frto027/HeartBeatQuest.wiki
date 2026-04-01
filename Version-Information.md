@@ -18,7 +18,7 @@ The latest not tested version can be found at the [github action](https://github
 <tr>
   <td><code>0.3.7</code></td>
   <!-- td -->
-  <td><code>1.37.0</code><code>1.40.8</code></td>
+  <td><code>1.37.0</code> <code>1.40.8</code></td>
   <td></td>
 </tr>
 <tr><td><code>0.3.4</code> - <code>0.3.6</code></td><td><code>1.40.8</code></td><td></td></tr>
