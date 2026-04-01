@@ -44,8 +44,6 @@ Bluetooth inside the game|`0.2.1`
 
 # Mod ID
 
-This mod uses ID `HeartBeatLanReceiver` for historical reason, only for game `1.40.8` or earlier version. 
-
-In the game version later than `1.40.8`, the mod will use id `HeartBeatQuest`.
+This mod uses ID `HeartBeatLanReceiver` for historical reason. 
 
 The data source `LAN`, which mentioned in the old mod ID, is removed in the `v0.3.5`. It is replaced by `OSC` data source.
