@@ -34,7 +34,7 @@ The latest not tested version can be found at the [github action](https://github
 
 Feature | Supported Version
 --|--
-Bluetooth Compat Fix | `0.4.0`
+Compat with more BLE Device | `0.4.0` or higher version
 Replay support | `0.3.5` or higher version, with replay mod v0.5.0(for game 1.40.8)
 Pulsoid data source | `0.3.4` or higher version
 HypeRate data source | `0.2.6` or higher version
