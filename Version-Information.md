@@ -13,7 +13,7 @@ The latest not tested version can be found at the [github action](https://github
   <td><code>0.4.1</code></td>
   <td rowspan=4> <code>1.35.0</code> <code>1.37.0</code> <code>1.40.4</code> <code>1.40.6</code> <code>1.40.7</code> <code>1.40.8</code> </td>
   <td> <code>1.37.0</code> <code>1.40.8</code></td>
-  <td>This is a pre-release.</td>
+  <td></td>
 </tr>
 <tr>
   <td><code>0.4.0</code></td>
